@@ -44,7 +44,6 @@ Supabase Edge Function `notify-match` (Deno)  ->  Gmail SMTP  ->  student's inbo
 ## Known limitations
 
 - There is no email verification. A student ID plus email acts as a weak password, so anyone who knows both can view or cancel that request.
-- Rate limits are per student ID and email, so someone who knows both could use up another student's hourly allowance.
 - Gmail's daily sending limit applies.
 
 ## Project structure
